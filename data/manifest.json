@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T11:09:34.801016+00:00",
+  "updated": "2026-12-27T11:27:04.547675+00:00",
   "frames": [
     {
       "site": "KHDC",
@@ -1595,80 +1595,6 @@
     },
     {
       "site": "KMOB",
-      "time": "2026-12-23T07:20:59Z",
-      "url": "./data/KMOB/20261223_072059.png",
-      "bounds": [
-        [
-          29.227719206199218,
-          -89.92758816696322
-        ],
-        [
-          32.13070517840169,
-          -86.55232698937826
-        ]
-      ],
-      "elevation_deg": 0.13,
-      "field": "reflectivity",
-      "velocity_url": "./data/KMOB/20261223_072059_vel.png",
-      "velocity_bounds": [
-        [
-          29.227830789878332,
-          -89.92767950470045
-        ],
-        [
-          32.130615893727445,
-          -86.55220778216538
-        ]
-      ],
-      "velocity_elevation_deg": 0.13,
-      "velocity_units": "kt",
-      "velocity_aliased": true,
-      "velocity_error": null,
-      "is_live": true,
-      "render_radius_km": 160,
-      "image_pixels": 2300,
-      "source": "Unidata NEXRAD Level II",
-      "s3_key": "2026/12/23/KMOB/KMOB20261223_072059_V06"
-    },
-    {
-      "site": "KMOB",
-      "time": "2026-12-23T07:27:59Z",
-      "url": "./data/KMOB/20261223_072759.png",
-      "bounds": [
-        [
-          29.22772048462765,
-          -89.927734173026
-        ],
-        [
-          32.130626505944484,
-          -86.55218584508067
-        ]
-      ],
-      "elevation_deg": 0.13,
-      "field": "reflectivity",
-      "velocity_url": "./data/KMOB/20261223_072759_vel.png",
-      "velocity_bounds": [
-        [
-          29.227785502978122,
-          -89.92771592701438
-        ],
-        [
-          32.13068739142101,
-          -86.55231971333951
-        ]
-      ],
-      "velocity_elevation_deg": 0.14,
-      "velocity_units": "kt",
-      "velocity_aliased": true,
-      "velocity_error": null,
-      "is_live": true,
-      "render_radius_km": 160,
-      "image_pixels": 2300,
-      "source": "Unidata NEXRAD Level II",
-      "s3_key": "2026/12/23/KMOB/KMOB20261223_072759_V06"
-    },
-    {
-      "site": "KMOB",
       "time": "2026-12-23T07:34:42Z",
       "url": "./data/KMOB/20261223_073442.png",
       "bounds": [
@@ -2258,6 +2184,80 @@
       "image_pixels": 2300,
       "source": "Unidata NEXRAD Level II",
       "s3_key": "2026/12/27/KMOB/KMOB20261227_105845_V06"
+    },
+    {
+      "site": "KMOB",
+      "time": "2026-12-27T11:12:36Z",
+      "url": "./data/KMOB/20261227_111236.png",
+      "bounds": [
+        [
+          29.227753615874896,
+          -89.92765599491338
+        ],
+        [
+          32.13063493713994,
+          -86.55231862475266
+        ]
+      ],
+      "elevation_deg": 0.22,
+      "field": "reflectivity",
+      "velocity_url": "./data/KMOB/20261227_111236_vel.png",
+      "velocity_bounds": [
+        [
+          29.227835408346564,
+          -89.9276758910966
+        ],
+        [
+          32.13063803570847,
+          -86.55231687359192
+        ]
+      ],
+      "velocity_elevation_deg": 0.22,
+      "velocity_units": "kt",
+      "velocity_aliased": true,
+      "velocity_error": null,
+      "is_live": true,
+      "render_radius_km": 160,
+      "image_pixels": 2300,
+      "source": "Unidata NEXRAD Level II",
+      "s3_key": "2026/12/27/KMOB/KMOB20261227_111236_V06"
+    },
+    {
+      "site": "KMOB",
+      "time": "2026-12-27T11:19:32Z",
+      "url": "./data/KMOB/20261227_111932.png",
+      "bounds": [
+        [
+          29.227736546922102,
+          -89.92766563890916
+        ],
+        [
+          32.130721011640084,
+          -86.55217200330998
+        ]
+      ],
+      "elevation_deg": 0.15,
+      "field": "reflectivity",
+      "velocity_url": "./data/KMOB/20261227_111932_vel.png",
+      "velocity_bounds": [
+        [
+          29.227837257744458,
+          -89.92767531421119
+        ],
+        [
+          32.130637795938206,
+          -86.55231734330081
+        ]
+      ],
+      "velocity_elevation_deg": 0.22,
+      "velocity_units": "kt",
+      "velocity_aliased": true,
+      "velocity_error": null,
+      "is_live": true,
+      "render_radius_km": 160,
+      "image_pixels": 2300,
+      "source": "Unidata NEXRAD Level II",
+      "s3_key": "2026/12/27/KMOB/KMOB20261227_111932_V06"
     }
   ]
 }
